@@ -4,7 +4,7 @@ PBC est un outil de pilotage budgétaire des conventions de recherche à destina
 
 Usuellement, les outils de gestion et de rapportage financier des tutelles gestionnaires des conventions de recherche sont avant tout destinés aux services comptables et ne permettent pas forcément de prendre en compte les éléments de suivi utiles du point de vue des porteurs de projets.
 
-PBC permets de suivre 👍 
+PBC permets de suivre :
 
 - les projets en cours de soumission
 - les versements des bailleurs
