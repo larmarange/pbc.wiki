@@ -12,4 +12,14 @@ Pour un projet en cours de soumission à financement, il est possible d'indiquer
 
 ## Lignes budgétaires <img src="https://raw.githubusercontent.com/larmarange/pbc/master/.extra_files/icones/006-business.png" align="right" />
 
-Cette sous-table a vocation à indiquer le budget accordé dans le cadre de cette convention, selon les catégories usuelles (Fonctionnement, Équipement, Personnel, Frais de Gestion) et selon l'organisme gestionnaire. Note : les **types de lignes budgétaires** auront été paramétrées lors de l'installation de l'application.
+Cette sous-table a vocation à indiquer le budget accordé dans le cadre de cette convention, selon les grandes catégories comptables usuelles (Fonctionnement, Équipement, Personnel, Frais de Gestion) et selon l'organisme gestionnaire. Note : les **types de lignes budgétaires** auront été paramétrées lors de l'installation de l'application.
+
+On renseignera donc le budget accordé en prévoyant un enregistrement par **ligne budgétaire** et en indiquant pour chacune le montant accordé. Le budget total accordé de la **convention** sera quant à lui automatiquement calculé.
+
+Certains bailleurs intègrent les frais de gestion dans le Fonctionnement. Il importe de bien les distinguer lors de la saisie du budget accordé dans PBC (Fonctionnement s'entends donc hors frais de gestion).
+
+## Versements <img src="https://raw.githubusercontent.com/larmarange/pbc/master/.extra_files/icones/009-cash.png" align="right" />
+
+La sous-table **Versements** permets de garder l'historique des montants transférés par le bailleur à l'organisme gestionnaire. Certains bailleurs peuvent verser l'ensemble du budget en une seule fois, d'autres prévoient des **versements** en plusieurs tranches.
+
+Dans PBC, les **versements** sont collectés par **ligne budgétaire**. 
