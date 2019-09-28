@@ -35,3 +35,7 @@ Chaque **ligne de crédit** doit être rattachée à une **ligne budgétaire** e
 Avant de pouvoir engager des **dépenses** sur une **ligne de crédit**, encore faut-il que des **crédits** aient été **ouverts** sur cette ligne.
 
 ## Crédits (ouvertures) <img src="https://github.com/larmarange/pbc/raw/master/.extra_files/icones/051-revenue.png" align="right" />
+
+La sous-table **Crédits** permets de suivre les mouvements de crédits sur les **lignes de crédit** crées précédemment. Il s'agit de reporter ici les mouvements de **crédits** mis en place par l'organisme gestionnaire.
+
+Dans le cas de fermeture de crédits, on renseignera une ouverture de crédits avec un montant négatif.
