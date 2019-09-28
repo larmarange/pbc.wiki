@@ -11,3 +11,5 @@ Toutes les autres tables (à l'exception de la table **Individus**) sont rattach
 Pour un projet en cours de soumission à financement, il est possible d'indiquer le budget demandé. Une fois le projet accepté, le montant du financement accordé sera renseigné dans la sous-table **Lignes budgétaires**.
 
 ## Lignes budgétaires <imr src="https://raw.githubusercontent.com/larmarange/pbc/master/.extra_files/icones/006-business.png" align="right" />
+
+Cette sous-table a vocation à indiquer le budget accordé dans le cadre de cette convention, selon les catégories usuelles (Fonctionnement, Équipement, Personnel, Frais de Gestion) et selon l'organisme gestionnaire. Note : les **types de lignes budgétaires** auront été paramétrées lors de l'installation de l'application.
