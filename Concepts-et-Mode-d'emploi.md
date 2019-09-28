@@ -1,5 +1,3 @@
-PBC est bâti autour de différentes tables.
-
 ## Conventions <img src="https://raw.githubusercontent.com/larmarange/pbc/master/.extra_files/icones/035-legal-document.png" align="right" />
 
 Élément central de PBC, la table **Conventions** regroupe tous les projets de recherche suivis. La notion de **convention** est ici entendue au sens large, indépendamment de la signature ou non d'une convention juridique. Il peut donc s'agir d'un projet non encore financé ou bien encore correspondre à la dotation budgétaire d'une UMR.
