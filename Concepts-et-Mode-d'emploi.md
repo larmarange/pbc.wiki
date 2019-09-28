@@ -22,4 +22,16 @@ Certains bailleurs intègrent les frais de gestion dans le Fonctionnement. Il im
 
 La sous-table **Versements** permets de garder l'historique des montants transférés par le bailleur à l'organisme gestionnaire. Certains bailleurs peuvent verser l'ensemble du budget en une seule fois, d'autres prévoient des **versements** en plusieurs tranches.
 
-Dans PBC, les **versements** sont collectés par **ligne budgétaire**. 
+Dans PBC, les **versements** sont collectés par **ligne budgétaire** : on aura donc un enregistrement par **date de versement** et par **ligne budgétaire**. 
+
+Dans l'hypothèse où l'on aurait besoin de considérer le remboursement au bailleur d'un trop perçu, il est possible d'enregistrer un **versement** avec un montant négatif.
+
+## Lignes de crédits <img src="https://github.com/larmarange/pbc/raw/master/.extra_files/icones/044-prince2.png" align="right" />
+
+Les **lignes de crédits** dépendent de l'organisation comptable de l'organisme gestionnaire. Pour les organismes publics, cela correspond le plus souvent à un CFI. Il s'agit ici de reproduire les lignes comptables mises en place par l'organisme gestionnaire pour la **convention**.
+
+Chaque **ligne de crédit** doit être rattachée à une **ligne budgétaire** et à un exercice comptable. Ainsi, dans le cadre d'un projet sur plusieurs années, les **lignes de crédit** seront recrées à chaque nouvel exercice comptable.
+
+Avant de pouvoir engager des **dépenses** sur une **ligne de crédit**, encore faut-il que des **crédits** aient été **ouverts** sur cette ligne.
+
+## Crédits (ouvertures) <img src="https://github.com/larmarange/pbc/raw/master/.extra_files/icones/051-revenue.png" align="right" />
