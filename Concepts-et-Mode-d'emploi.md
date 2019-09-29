@@ -95,7 +95,11 @@ On peut également indiquer optionnellement la **ventilation budgétaire** à la
 
 Dans le cadre d'une **dépense** de type salaire, on indiquera toujours la **ligne de crédits** correspondante puis le *contrat* auquel est rattaché ce salaire. Les champs *bénéficiaire* et **ventilation budgétaire** seront automatiquement remplis à partir des données de la table **recrutements**. Si un salaire est prélevé sur plusieurs **lignes de crédits** (certains organismes gestionnaires gère par exemple la PPE ou provision perte d'emploi sur des lignes spécifiques), on saisira une **dépense** différente par **ligne de crédits**.
 
+## Fichiers <img src="https://github.com/larmarange/pbc/raw/master/.extra_files/icones/025-exchange.png" align="right" />
 
+La table **Fichiers** permet d'associer à une **convention** tout type de documents : lettre de notification, budget prévisionnel, attestation de versement, rapport d'activités...
 
+## Individus <img src="https://github.com/larmarange/pbc/raw/master/.extra_files/icones/023-human-resources.png" align="right" />
 
+Il s'agit d'une table générique partagée entre les différentes **conventions**. Les **individus** ne sont pas à confondre avec les utilisateurs du logiciel PBC (il s'agit de deux tables différentes). Les **individus** peuvent être mentionnés comme *porteur* d'une **convention**, *bénficiaire* d'un **recrutement** ou *bénéficiaire* d'une **dépense**. Sur la fiche d'un **individu**, on peut voir tous les enregistrements qui lui sont associés.
 
