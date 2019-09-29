@@ -11,6 +11,9 @@
 - **Utilisé** : somme des **dépenses**, soit *utilisé* + *liquidé*
 - **Disponible** : *ouvert* moins *utilisé*, correspond aux fonds disponibles sur une *ligne de crédits*.
 - **Reste à engager** : *accordé* (hors frais de gestion) moins *utilisé* pour les **conventions** et les **lignes budgétaires**, *prévisionnel* moins *utilisé* pour les rubriques et lignes de **ventilation budgétaire**.
-- 
+- **Salaires restant à verser** : total des *prévisionnel* des **recrutements** moins le total des **dépenses** associées à un **recrutement**.
+- **Reste à dépenser** : *reste à engager* mois les *salaires restant à verser*
+- **Budget à ventiler** : à l'échelle d'une **convention**, *accordé hors frais de gestion* moins la somme des *prévisionnels* des lignes de **ventilation budgétaire**.
+- **Dépenses non ventilées** : somme des **dépenses** sans **ventilation budgétaire**
 
 
