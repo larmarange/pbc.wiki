@@ -2,5 +2,15 @@
 
 - **Accordé** : montant accordé par le bailleur, réparti par **ligne budgétaire**. Au niveau d'une **convention**, on distingue les *frais de gestion*, le montant total *accordé hors frais de gestion* et le *total accordé* (somme des deux précédents.
 - **Prévisionnel** : pour les lignes et les rubriques de **ventilation budgétaire**, il s'agit de la répartition prévisionnelle du budget *accordé (hors frais de gestion)*. Pour savoir si le budget *accordé* a été *ventilé*, on pourra se référer au *budget non ventilé* sur la fiche **convention** qui correspond au budget *accordé hors frais de gestion* moins le total des *prévisionnels* des lignes de **ventilation budgétaire**. Pour les **recrutements**, il s'agit du *coût total prévisionnel du contrat*.
-- **Versé** : total des **versements**, par **convention** et **ligne budgétaire**.
-- **Reste à verser** : *accordé* moins *versé*, sommes que le bailleur doit encore verser à l'organisme gestionnaire
+- **Versé** : total des **versements** du bailleur, par **convention** et **ligne budgétaire**.
+- **Reste à verser** : *accordé* moins *versé*, sommes que le bailleur doit encore verser à l'organisme gestionnaire.
+- **Ouvert** : total des **ouvertures de crédits** par l'organisme de gestion, par **convention**, **ligne budgétaire** et **ligne de crédits**.
+- **Reste à ouvrir** : *versé* (hors frais de gestion) moins *ouvert*, sommes reçues par l'organisme gestionnaire qui n'ont pas encore été ouvertes sur une **ligne de crédits**.
+- **Réservé** : somme des **dépenses** ayant le statut *réservée*.
+- **Liquidé** : somme des **dépenses* ayant le statut *liquidée*.
+- **Utilisé** : somme des **dépenses**, soit *utilisé* + *liquidé*
+- **Disponible** : *ouvert* moins *utilisé*, correspond aux fonds disponibles sur une *ligne de crédits*.
+- **Reste à engager** : *accordé* (hors frais de gestion) moins *utilisé* pour les **conventions** et les **lignes budgétaires**, *prévisionnel* moins *utilisé* pour les rubriques et lignes de **ventilation budgétaire**.
+- 
+
+
