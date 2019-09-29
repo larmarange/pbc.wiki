@@ -4,7 +4,7 @@
 
 Toutes les autres tables (à l'exception de la table **Individus**) sont rattachées à une convention. Par exemple, une **ouverture de crédits** ou une **dépense** seront systématiquement rattachées à une **convention** particulière. Une **convention** peut avoir des fonds gérées par plusieurs organismes gestionnaires, par exemple dans le cas de la dotation budgétaire d'une unité de recherche ayant plusieurs tutelles.
 
-*A minima*, pour créer une nouvelle **convention* *, il faut renseigner son *nom* et son *statut* (en projet, soumise à financement, active, clôturée ou refusée). Si la date de *début* et la date de *fin* sont renseignée, la *durée* en mois sera automatiquement calculée.
+*A minima*, pour créer une nouvelle **convention**, il faut renseigner son *nom* et son *statut* (en projet, soumise à financement, active, clôturée ou refusée). Si la date de *début* et la date de *fin* sont renseignée, la *durée* en mois sera automatiquement calculée.
 
 On peut également indiquer le *porteur* du projet. Si le *porteur* n'est pas disponible dans la liste déroulante, il faudra créer un nouvel enregistrement dans la table générique **Individus**.
 
