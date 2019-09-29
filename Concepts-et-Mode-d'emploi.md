@@ -37,3 +37,28 @@ Avant de pouvoir engager des **dépenses** sur une **ligne de crédit**, encore 
 La sous-table **Crédits** permets de suivre les mouvements de crédits sur les **lignes de crédit** crées précédemment. Il s'agit de reporter ici les mouvements de **crédits** mis en place par l'organisme gestionnaire.
 
 Dans le cas de fermeture de crédits, on renseignera une ouverture de crédits avec un montant négatif.
+
+## Ventilation budgétaire <img src="https://github.com/larmarange/pbc/raw/master/.extra_files/icones/024-tasks.png" align="right" />
+
+Alors que les **lignes de crédits** ont vocation à reproduire le système comptable de l'organisme gestionnaire, la **ventilation budgétaire**, qui est optionnelle dans PBC, vise à permettre d'organiser le budget selon des catégories libres, selon la vision du porteur de projet. PBC permets d'avoir recours à une **ventilation budgétaire** à un niveau ou bien à deux niveaux via les **rubriques de ventilation**.
+
+Exemple de ventilation budgétaire à deux niveau :
+
+- Collecte des données
+    - Terrain volet qualitatif
+    - Terrain volet quantitatif
+- Coordination
+    - Missions de coordination
+    - Equipement informatique
+- Valorisation
+    - Conférences
+    - Traductions
+    - Frais de publications
+
+La **ventilation budgétaire** est totalement libre et peut donc s'adapter aux spécificités de chaque projet.
+
+Dans le cadre d'une ventilation à deux niveaux, il faut au préalable définir les **rubriques de ventilation** avant de créer les différentes lignes de **ventilation budgétaire**.
+
+Pour chaque ligne de **ventilation budgétaire**, outre un *intitulé* (obligatoire) et une **rubrique de ventilation** (optionnelle), il est possible d'indiquer un montant *prévisionnel* afin de pouvoir suivre le taux de consommation des crédits ligne par ligne. Au cours de la vie d'un projet, on pourra toujours faire évoluer ce *prévisionnel* en fonction des arbitrages retenus.
+
+Pour savoir si l'ensemble de son budget a été réparti selon une **ventilation budgétaire**, on pourra se référer à l'indicateur *Budget non ventilé* calculé automatiquement sur les fiches **Conventions** : il correspond au montant total accordé hors frais de gestion moins le total du prévisionnel des lignes de **ventilation budgétaire**.
