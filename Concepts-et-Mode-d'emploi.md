@@ -4,9 +4,11 @@
 
 Toutes les autres tables (à l'exception de la table **Individus**) sont rattachées à une convention. Par exemple, une **ouverture de crédits** ou une **dépense** seront systématiquement rattachées à une **convention** particulière. Une **convention** peut avoir des fonds gérées par plusieurs organismes gestionnaires, par exemple dans le cas de la dotation budgétaire d'une unité de recherche ayant plusieurs tutelles.
 
-*A minima*, pour créer une nouvelle **convention* *, il faut renseigner son nom et son statut (en projet, soumise à financement, active, clôturée ou refusée). Si la date de début et la date de fin sont renseignée, la durée en mois sera automatiquement calculée.
+*A minima*, pour créer une nouvelle **convention* *, il faut renseigner son *nom* et son *statut* (en projet, soumise à financement, active, clôturée ou refusée). Si la date de *début* et la date de *fin* sont renseignée, la *durée* en mois sera automatiquement calculée.
 
-Pour un projet en cours de soumission à financement, il est possible d'indiquer le budget demandé. Une fois le projet accepté, le montant du financement accordé sera renseigné dans la sous-table **Lignes budgétaires**.
+On peut également indiquer le *porteur* du projet. Si le *porteur* n'est pas disponible dans la liste déroulante, il faudra créer un nouvel enregistrement dans la table générique **Individus**.
+
+Pour un projet en cours de soumission à financement, il est possible d'indiquer le budget *demandé*. Une fois le projet accepté, le montant du financement *accordé* sera renseigné dans la sous-table **Lignes budgétaires**, le montant total étant automatiquement calculé.
 
 ## Lignes budgétaires <img src="https://raw.githubusercontent.com/larmarange/pbc/master/.extra_files/icones/006-business.png" align="right" />
 
@@ -42,7 +44,7 @@ Dans le cas de fermeture de crédits, on renseignera une ouverture de crédits a
 
 Alors que les **lignes de crédits** ont vocation à reproduire le système comptable de l'organisme gestionnaire, la **ventilation budgétaire**, qui est optionnelle dans PBC, vise à permettre d'organiser le budget selon des catégories libres, selon la vision du porteur de projet. PBC permets d'avoir recours à une **ventilation budgétaire** à un niveau ou bien à deux niveaux via les **rubriques de ventilation**.
 
-Exemple de ventilation budgétaire à deux niveau :
+Exemple de **ventilation budgétaire** à deux niveaux :
 
 - Collecte des données
     - Terrain volet qualitatif
@@ -62,3 +64,15 @@ Dans le cadre d'une ventilation à deux niveaux, il faut au préalable définir 
 Pour chaque ligne de **ventilation budgétaire**, outre un *intitulé* (obligatoire) et une **rubrique de ventilation** (optionnelle), il est possible d'indiquer un montant *prévisionnel* afin de pouvoir suivre le taux de consommation des crédits ligne par ligne. Au cours de la vie d'un projet, on pourra toujours faire évoluer ce *prévisionnel* en fonction des arbitrages retenus.
 
 Pour savoir si l'ensemble de son budget a été réparti selon une **ventilation budgétaire**, on pourra se référer à l'indicateur *Budget non ventilé* calculé automatiquement sur les fiches **Conventions** : il correspond au montant total accordé hors frais de gestion moins le total du prévisionnel des lignes de **ventilation budgétaire**.
+
+## Recrutements <img src="https://github.com/larmarange/pbc/raw/master/.extra_files/icones/067-human-resources-1.png" align="right" />
+
+La table des **recrutements** permets de suivre les différents contrats de travail prévus sur une convention. *A minima*, il faut juste indiqué l'*intitulé* du poste. Pour renseigner le *bénficiaire* du contrat, si son nom n'est pas disponible dans la liste déroulante, il faut ajouter un enregistrement à la table générale **Individus**.
+
+Si les dates de *début* et de *fin*, la *durée* du contrat (en mois) est automatiquement calculé.
+
+Optionnellement, on peut indiquer la **ligne budgétaire** et et la **ventilation budgétaire** sur lesquelles les salaires de ce contrat seront prélevés. Il n'y a pas de champs **ligne de crédits** dans la mesure où, selon l'organisme gestionnaire, les salaires pourront être prélevés sur plusieurs **lignes de crédits** et/ou sur plusieurs *exercices* comptables.
+
+Si l'on précise le *coût total prévisionnel* du contrat, PBC calculera le montant *dépensé* et les *salaires restant à verser*.
+
+## Dépenses <img src="https://github.com/larmarange/pbc/raw/master/.extra_files/icones/005-expenses.png" align="right" />
