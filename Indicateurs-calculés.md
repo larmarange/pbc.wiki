@@ -1,0 +1,1 @@
+À chaque fois qu'une **convention** ou l'un de ses enregistrements associés est modifié, PBC calcule et mets à jour une série d'indicateurs, par **convention**, par **ligne budgétaire**, par **ligne de crédits**, par **rubrique de ventilation**, par ligne de **ventilation budgétaire** et par **recrutement**.
