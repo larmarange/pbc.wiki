@@ -6,9 +6,9 @@
 - **Reste à verser** : *accordé* moins *versé*, sommes que le bailleur doit encore verser à l'organisme gestionnaire.
 - **Ouvert** : total des **ouvertures de crédits** par l'organisme de gestion, par **convention**, **ligne budgétaire** et **ligne de crédits**.
 - **Reste à ouvrir** : *versé* (hors frais de gestion) moins *ouvert*, sommes reçues par l'organisme gestionnaire qui n'ont pas encore été ouvertes sur une **ligne de crédits**.
-- **Réservé** : somme des **dépenses** ayant le statut *réservée*.
-- **Liquidé** : somme des **dépenses* ayant le statut *liquidée*.
-- **Utilisé** : somme des **dépenses**, soit *utilisé* + *liquidé*
+- **Non liquidé** : somme des **dépenses** ayant le statut *non liquidée*.
+- **Liquidé** : somme des **dépenses** ayant le statut *liquidée*.
+- **Utilisé** : somme des **dépenses**, soit *non liquidé* + *liquidé*
 - **Disponible** : *ouvert* moins *utilisé*, correspond aux fonds disponibles sur une *ligne de crédits*.
 - **Reste à engager** : *accordé* (hors frais de gestion) moins *utilisé* pour les **conventions** et les **lignes budgétaires**, *prévisionnel* moins *utilisé* pour les rubriques et lignes de **ventilation budgétaire**.
 - **Salaires restant à verser** : total des *prévisionnel* des **recrutements** moins le total des **dépenses** associées à un **recrutement**.
